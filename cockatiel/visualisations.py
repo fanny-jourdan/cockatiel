@@ -3,16 +3,17 @@ A module for generating plots for the explanations on notebooks.
 """
 import numpy as np
 import matplotlib.pyplot as plt
-from IPython.core.display import display, HTML
+from IPython.core.display import HTML
 import nltk
 from nltk.tokenize import word_tokenize
+from IPython import display
 
 from .utils import extract_clauses
 
 from typing import List, Optional
 
 nltk.download('punkt')
-plt.style.use('seaborn')
+plt.style.use('ggplot')
 
 
 def print_legend(colors, label_to_criterion):
